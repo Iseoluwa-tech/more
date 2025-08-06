@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">MOREPLEX</div>
+      <nav>
+        <a href="#" class="nav-item">Dashboard</a>
+        <a href="#" class="nav-item">Stream</a>
+        <a href="#" class="nav-item">Plans</a>
+        <a href="#" class="nav-item">Wallet</a>
+        <a href="#" class="nav-item">Help</a>
+        <a href="#" class="nav-item active">Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="profile">Profile</button>
+        <button class="tab-btn" data-tab="business">Business</button>
+        <button class="tab-btn" data-tab="language">Language</button>
+        <button class="tab-btn" data-tab="password">Password</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="tab-content" id="profile">
+        <h2>Profile Settings</h2>
+        <p>Update your personal information here.</p>
+      </div>
+
+      <div class="tab-content hidden" id="business">
+        <h2>Business Settings</h2>
+        <p>Manage your business information and preferences.</p>
+      </div>
+
+      <div class="tab-content hidden" id="language">
+        <h2>Change Language</h2>
+        <label for="language">Select language</label>
+        <select id="language">
+          <option>English</option>
+          <option>French</option>
+          <option>Spanish</option>
+        </select>
+      </div>
+
+      <div class="tab-content hidden" id="password">
+        <h2>Password Settings</h2>
+        <label for="password">New Password</label><br />
+        <input type="password" id="password" placeholder="Enter new password" />
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
